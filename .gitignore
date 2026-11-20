@@ -259,6 +259,7 @@ activemq-data/
 
 # Environments
 .env
+*.env
 .envrc
 .venv
 env/
@@ -325,24 +326,38 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Ansible
-.ansible/*
-inventory/*.yaml
-playbooks/host_vars/**/*.yaml
-playbooks/group_vars/**/*.yaml
+# The default root path for Ansible config files on the controller
+.ansible/
 
-# Ansible runtime scripts and templates
-playbooks/scripts/*
-playbooks/templates/*
+# Retry files generated for failed Ansible playbook runs
+*.retry
 
-# Ansible inventory
-!inventory/hosts.example.yaml
+# Ansible Molecule
+.molecule/
+
+# antsibull-changelog plugin cache
+changelogs/.plugin-cache.yaml
+
+# Galaxy build/import artifacts
+importer_result.json
+
+# Ansible playbook project collections
+collections/*
+!collections/requirements.yml
+
+# Ansible inventory (local/private)
+inventory/*
+!inventory/hosts.example.yml
+
+# Ansible host_vars / group_vars
+host_vars/
+group_vars/
 
 # General configuration file and examples folder
-config/*
+config/
 credentials/
-credentials.yaml
-examples/*
+examples/
 
 ## LLM
-.agents/sessions/*
+.agents/plans/
+.agents/sessions/
