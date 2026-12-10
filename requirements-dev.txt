@@ -4,7 +4,7 @@
 # by `make lint`. PyYAML and Jinja2 are used by hack/generate.py.
 ansible-lint==26.11.0
 molecule==26.11.1
-PyYAML==6.0.3
+PyYAML==6.0.4
 Jinja2==3.1.6
 ruff==0.17.2
 yamllint==1.38.0
